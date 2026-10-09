@@ -1,0 +1,143 @@
+/* fixed the spacing around the page */
+* {
+  margin: 0;
+}
+
+.header {
+  position: fixed;
+  left: 0;
+  right: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+/* navigation bar settings */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+  background-color: #1e293b;
+  color: white;
+}
+
+.logo {
+  color: aliceblue;
+  font-size: 24px;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+}
+
+.nav-links li {
+  margin-left: 30px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.nav-links a:hover {
+  color: #38bdf8;
+}
+
+/* hero section settings */
+.hero {
+  height: 100vh;
+  background-color: #0f172a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  margin-bottom: 15px;
+  color: white;
+}
+
+.hero-content p {
+  font-size: 20px;
+  margin-bottom: 32px;
+  color: #cbd5e1;
+}
+
+.btn {
+  padding: 18px 28px;
+  background-color: #38bdf8;
+  color: #0f172a;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+.btn:hover {
+  background-color: #0ea5e9;
+}
+
+/* skills section settings */
+.skills {
+  padding: 60px;
+  text-align: center;
+  background-color: #f1f5f9;
+}
+
+.skills h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.skills-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+.skill-box {
+  background-color: white;
+  padding: 25px;
+  width: 220px;
+  border-radius: 8px;
+}
+
+.skill-box h3 {
+  margin-bottom: 10px;
+  color: #0ea5e9;
+}
+
+/* contect me section settings */
+.contact {
+  padding: 60px;
+  text-align: center;
+  background-color: #1e293b;
+  color: white;
+}
+
+.contact h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.contact-info {
+  margin-top: 25px;
+}
+
+.contact-info p {
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+/* footer settings */
+.footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #0f172a;
+  color: #94a3b8;
+}
