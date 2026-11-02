@@ -1,0 +1,64 @@
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #000;
+}
+
+.display {
+    color: white;
+    font-size: 85px;
+    text-align: right;
+    margin-bottom: 15px;
+    padding-right: 15px;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.btn {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    border: none;
+    font-size: 32px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: filter 0.1s;
+}
+
+.btn:active {
+    filter: brightness(1.5);
+}
+
+.btn-dark {
+    background-color: #333333;
+    color: white;
+}
+
+.btn-light {
+    background-color: #a5a5a5;
+    color: black;
+    font-size: 28px;
+}
+
+.btn-orange {
+    background-color: #ff9f0a;
+    color: white;
+    font-size: 36px;
+}
+
+.btn-zero {
+    grid-column: span 2;
+    width: 156px; 
+    border-radius: 36px;
+    justify-content: center;
+}

@@ -1,0 +1,34 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #eef1fb;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+}
+.container {
+  width: 380px;
+  max-width: calc(100% - 40px);
+  background: white;
+  padding: 20px;
+  border-radius: 6px;
+  box-shadow: 0 2px 10px #ddd;
+}
+h2 { margin: 0 0 18px; }
+.add-row { display: flex; gap: 8px; }
+#taskInput { flex: 1; min-width: 0; padding: 9px; border: 1px solid #ddd; }
+button { cursor: pointer; border: 1px solid #ddd; background: white; padding: 7px 9px; border-radius: 4px; }
+#addBtn { background: #4285f4; color: white; border: none; }
+.hint { color: #888; font-size: 11px; margin-top: 16px; }
+.filters { display: flex; justify-content: flex-end; gap: 3px; margin: 12px 0; }
+.filters button { border: 0; font-size: 12px; }
+.filters .selected { background: #e2ecff; color: #2864cb; }
+ul { list-style: none; padding: 0; margin: 0; }
+li { display: flex; align-items: center; gap: 8px; padding: 11px 2px; border-bottom: 1px solid #eee; }
+.task-text { flex: 1; overflow-wrap: anywhere; cursor: text; }
+.done { text-decoration: line-through; color: #999; }
+.delete-btn { border: 0; color: #888; }
+.edit-input { flex: 1; min-width: 0; padding: 5px; }
+.bottom { display: flex; justify-content: space-between; align-items: center; margin-top: 14px; gap: 10px; color: #888; font-size: 11px; }
+.bottom button { font-size: 10px; padding: 5px; }

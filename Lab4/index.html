@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo App</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h2>Todo App</h2>
+    <div class="add-row">
+      <input id="taskInput" type="text" placeholder="What needs doing?">
+      <button id="addBtn">Add</button>
+    </div>
+    <p class="hint">Tip: double-click a task to edit it. Press Enter to save.</p>
+    <div class="filters">
+      <button id="allBtn" class="selected">All</button>
+      <button id="activeBtn">Active</button>
+      <button id="completedBtn">Completed</button>
+    </div>
+    <ul id="taskList"></ul>
+    <div class="bottom">
+      <span id="count">0 items left</span>
+      <div>
+        <button id="clearCompletedBtn">Clear completed</button>
+        <button id="clearAllBtn">Clear all</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

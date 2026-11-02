@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iOS Calculator</title>
+    <link rel="stylesheet" href="page.css">
+</head>
+<body>
+    <div>
+        <div class="display" id="display">0</div>
+        
+        <div class="buttons">
+            <button class="btn btn-light">AC</button>
+            <button class="btn btn-light">+/-</button>
+            <button class="btn btn-light">%</button>
+            <button class="btn btn-orange">÷</button>
+            
+            <button class="btn btn-dark">7</button>
+            <button class="btn btn-dark">8</button>
+            <button class="btn btn-dark">9</button>
+            <button class="btn btn-orange">×</button>
+            
+            <button class="btn btn-dark">4</button>
+            <button class="btn btn-dark">5</button>
+            <button class="btn btn-dark">6</button>
+            <button class="btn btn-orange">−</button>
+            
+            <button class="btn btn-dark">1</button>
+            <button class="btn btn-dark">2</button>
+            <button class="btn btn-dark">3</button>
+            <button class="btn btn-orange">+</button>
+            
+            <button class="btn btn-dark btn-zero">0</button>
+            <button class="btn btn-dark">.</button>
+            <button class="btn btn-orange">=</button>
+        </div>
+    </div>
+    <script>
+        const display = document.getElementById('display');
+
+        let currentInput = '0';
+        let prevInput = '';
+        let operator = null;
+
+        const buttons = document.querySelectorAll('.btn');
+
+        buttons.forEach(button => {button.addEventListener('click', () => {
+            const value = button.innerText;
+
+            if(value == "AC"){
+                currentInput = '0';
+                previousInput = '';
+                operator = null;
+                updateDisplay();
+                return;
+            }
+
+            if(value == "+/-"){
+                currentInput = (parseFloat(currentInput) * -1).toString();
+                updateDisplay();
+                return;
+            }
+
+            if(value == "%"){
+                currentInput = (parseFloat(currentInput) / 100).toString();
+                updateDisplay();
+                return;
+            }
+
+            if(value == '+'){
+                operator = '+';
+                prevInput = currentInput;
+                currentInput = '0';
+                updateDisplay();
+                return;
+            }
+
+            if(value == '−'){
+                operator = '-';
+                prevInput = currentInput;
+                currentInput = '0';
+                updateDisplay();
+                return;
+            }
+
+            if(value == '×'){
+                operator = '*';
+                prevInput = currentInput;
+                currentInput = '0';
+                updateDisplay();
+                return;
+            }
+
+            if(value == '÷'){
+                operator = '/';
+                prevInput = currentInput;
+                currentInput = '0';
+                updateDisplay();
+                return;
+            }
+            
+            if(value == '='){
+                if(prevInput == '')
+                    return;
+
+                switch(operator){
+                    case '+':
+                        currentInput = (parseFloat(currentInput) + parseFloat(prevInput)).toString();
+                        prevInput = '';
+                        operator = null;
+                        updateDisplay();
+                        break;
+                    case '-':
+                        currentInput = (parseFloat(prevInput) - parseFloat(currentInput)).toString();
+                        prevInput = '';
+                        operator = null;
+                        updateDisplay();
+                        break;
+
+                    case '*':
+                        currentInput = (parseFloat(currentInput) * parseFloat(prevInput)).toString();
+                        prevInput = '';
+                        operator = null;
+                        updateDisplay();
+                        break;
+                        
+                    case '/':
+                        currentInput = (parseFloat(prevInput) / parseFloat(currentInput)).toString();
+                        prevInput = '';
+                        operator = null;
+                        updateDisplay();
+                        break;
+                }
+                return;
+            }
+
+            if(currentInput != '0'){
+                currentInput += value;
+                updateDisplay();
+                return;
+            }else{
+                currentInput = value;
+                updateDisplay();
+                return;
+            }
+            });
+        });
+
+        function updateDisplay() {
+           display.innerText = currentInput;
+        }
+
+    </script>
+</body>
+</html>
